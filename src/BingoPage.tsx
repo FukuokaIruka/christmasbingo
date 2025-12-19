@@ -3,7 +3,7 @@
 import { useState, useCallback, useEffect } from 'react';
 import './BingoPage.css';
 
-const TOTAL_NUMBERS = 100;
+const TOTAL_NUMBERS = 76;
 
 export default function BingoPage() {
   const [calledNumbers, setCalledNumbers] = useState<Set<number>>(() => {
