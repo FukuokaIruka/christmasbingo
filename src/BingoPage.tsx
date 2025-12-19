@@ -58,7 +58,7 @@ export default function BingoPage() {
     <div className="bingo-container">
       {/* Header with reset in corner */}
       <header className="bingo-header">
-        <h1>🎄 Christmas Bingo 🎅</h1>
+        <h1>🎄 Christmas Bingo KUT v1.1 🎅</h1>
         <p className="subtitle">Numbers Called: {calledNumbers.size} / {TOTAL_NUMBERS}</p>
         <button className="reset-button" onClick={resetGame}>
           🔄 Reset
