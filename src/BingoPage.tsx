@@ -1,5 +1,3 @@
-// BingoPage.tsx - Full updated version
-
 import { useState, useCallback, useEffect } from 'react';
 import './BingoPage.css';
 
@@ -44,7 +42,19 @@ export default function BingoPage() {
     setCalledNumbers(prev => new Set([...prev, newNumber]));
   }, [calledNumbers]);
 
-  // Reset with confirmation
+  // Spacebar to draw number
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.code === 'Space') {
+        e.preventDefault(); // Prevent page scroll
+        drawNumber();
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [drawNumber]);
+
   const resetGame = () => {
     if (window.confirm('⚠️ Reset the entire game?\n\nThis will clear all called numbers!')) {
       setCalledNumbers(new Set());
@@ -56,12 +66,11 @@ export default function BingoPage() {
 
   return (
     <div className="bingo-container">
-      {/* Header with reset in corner */}
       <header className="bingo-header">
         <h1>🎄 Christmas Bingo KUT v1.1 🎅</h1>
         <p className="subtitle">Numbers Called: {calledNumbers.size} / {TOTAL_NUMBERS}</p>
         <button className="reset-button" onClick={resetGame}>
-          🔄 Reset
+          Reset
         </button>
       </header>
 
@@ -69,8 +78,10 @@ export default function BingoPage() {
         <div className="left-panel">
           <div className="current-number-card">
             <h2>Current Number</h2>
-            <div key={currentNumber}
-            className={`current-number ${currentNumber !== null ? 'active' : ''}`}>
+            <div 
+              key={currentNumber}
+              className={`current-number ${currentNumber !== null ? 'active' : ''}`}
+            >
               {currentNumber !== null ? currentNumber : '?'}
             </div>
           </div>
@@ -79,6 +90,7 @@ export default function BingoPage() {
             <button className="draw-button" onClick={drawNumber}>
               🎁 Draw Number 🎁
             </button>
+            <p className="hint">or press SPACE</p>
           </div>
 
           <div className="recent-calls">
