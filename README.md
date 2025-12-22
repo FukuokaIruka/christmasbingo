@@ -27,7 +27,6 @@ stuff I googled during software engineering class:
 - Vite (fast boi)
 - Firebase Hosting (free real estate)
 - CSS (PAIN)
-- Stack Overflow (my real teacher)
 
 ## How to Run
 
