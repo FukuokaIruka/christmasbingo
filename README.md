@@ -43,3 +43,42 @@ npm run build
 
 # deploy to firebase
 firebase deploy
+```
+
+## Controls
+
+| Action | How |
+|--------|-----|
+| Draw number | Click button or SPACEBAR |
+| Reset game | Find the tiny button in corner (good luck) |
+| gift | When someone bingo then they pick one gift. we did while elephant |
+
+## Screenshots
+
+trust me bro it looks good
+
+## Known Bugs
+
+- None (I simply do not acknowledge them)
+
+## Contributing
+
+why would you
+
+## License
+
+Do whatever you want idc
+
+## Credits
+
+- Me (the GOAT)
+- Claude AI (carried)
+- Google (for hosting this for free like a legend)
+- Monster energy pipeline punch ultra (the real MVP)
+- My homework (sorry)
+
+---
+
+Made with ✨ procrastination ✨ and Christmas spirit
+
+⭐ Star this repo or Santa skips your house ⭐
